@@ -1,0 +1,3 @@
+START OF
+Contenido de prueba, referencia a DukeIA en este segundo archivo.
+END OF

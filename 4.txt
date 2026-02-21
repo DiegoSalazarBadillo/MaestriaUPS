@@ -1,0 +1,3 @@
+START OF
+Texto de ejemplo que contiene DukeIA en el cuarto archivo.
+END OF
